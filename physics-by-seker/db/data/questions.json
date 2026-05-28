@@ -1,0 +1,548 @@
+[
+  {
+    "id": "q_k1",
+    "topicId": "kinematika",
+    "text": "1.Düzxətli bərabərsürətli hərəkətdə sürətin düsturu hansıdır?",
+    "options": [
+      "v = s / t",
+      "v = s * t",
+      "v = a * t",
+      "v = F*s"
+    ],
+    "correctIndex": 0,
+    "explanation": "Düzxətli bərabərsürətli hərəkətdə sürət vahid zamandakı yerdəyişməyə bərabərdir: v = s / t."
+  },
+  {
+    "id": "q_k2",
+    "topicId": "kinematika",
+    "text": "2.Düzxətli bərabərsürətli hərəkətdə cismin təcili nəyə bərabərdir?",
+    "options": [
+      "Sıfıra",
+      "Konstant böyük qiymətə",
+      "Cazibə təcilinə",
+      "Sürətin kvadratına"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bərabərsürətli hərəkətdə sürət dəyişmədiyi üçün (v = const), təcil sıfıra bərabərdir (a = 0)."
+  },
+  {
+    "id": "q_k3",
+    "topicId": "dzxtli-brabrtcilli-hrkt",
+    "text": "Vo = 10 m/s başlanğıc sürətlə hərəkət edən cisim a = 2 m/s² təcillə bərabəryeyinləşən hərəkət edir. 5 saniyə sonra onun sürəti nə qədər olar?",
+    "options": [
+      "10 m/s",
+      "15 m/s",
+      "20 m/s",
+      "25 m/s"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bərabəryeyinləşən hərəkətdə sürət düsturu: v = vo + at. Yerində yazaq: v = 10 + 2 * 5 = 20 m/s"
+  },
+  {
+    "id": "q_k4",
+    "topicId": "dzxtli-brabrtcilli-hrkt",
+    "text": "Sərbəstdüşən cisim 3 saniyə ərzində neçə metr yol qət edər? (g = 10 m/s²)",
+    "options": [
+      "15 m",
+      "30 m",
+      "45 m",
+      "90 m"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sərbəstdüşmədə gedilən yol: h = gt² / 2. Qiymətləri yazaq: h = 10 * 3² / 2 = 45 m."
+  },
+  {
+    "id": "q_d1",
+    "topicId": "dinamika",
+    "text": "Nyutonun ikinci qanununun riyazi ifadəsi hansıdır?",
+    "options": [
+      "F = m * a",
+      "F = k * x",
+      "F = \\mu * N",
+      "F = G * m1 * m2 / r^2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nyutonun ikinci qanununa görə cismə təsir edən əvəzləyici qüvvə kütlə ilə təcilin hasilinə bərabərdir: $F = ma$."
+  },
+  {
+    "id": "q_d2",
+    "topicId": "dinamika",
+    "text": "Kütləsi $5\\text{ kq}$ olan cismə təsir edən qüvvələrin əvəzləyicisi $20\\text{ N}$-dir. Cismin təcilini tapın.",
+    "options": [
+      "0.25 m/s²",
+      "4 m/s²",
+      "100 m/s²",
+      "15 m/s²"
+    ],
+    "correctIndex": 1,
+    "explanation": "$F = ma \\Rightarrow a = F / m$. Buradan $a = 20 / 5 = 4 \\text{ m/s}^2$ alırıq."
+  },
+  {
+    "id": "q_d3",
+    "topicId": "dinamika",
+    "text": "Elastiklik qüvvəsinin deformasiya böyüklüyündən asılılığını ifadə edən Huk qanununun düsturu hansıdır?",
+    "options": [
+      "F = -k * x",
+      "F = m * g",
+      "F = \\mu * N",
+      "F = G * m / r^2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Huk qanununa görə elastiklik qüvvəsi deformasiya ilə düz mütənasib olub, onun əksinə yönəlir: $F = -kx$."
+  },
+  {
+    "id": "q_d4",
+    "topicId": "dinamika",
+    "text": "Sürtünmə qüvvəsinin düsturu hansıdır?",
+    "options": [
+      "F = \\mu * N",
+      "F = k * x",
+      "F = m * a",
+      "F = m * g"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sürtünmə qüvvəsi sürüşmə sürtünmə əmsalı ilə sıxıcı (dayağın reaksiya) qüvvəsinin hasilinə bərabərdir: $F = \\mu N$."
+  },
+  {
+    "id": "q_d5",
+    "topicId": "dinamika",
+    "text": "Nyutonun üçüncü qanununa görə iki cismin qarşılıqlı təsir qüvvələri arasında hansı münasibət doğrudur?",
+    "options": [
+      "F₁ = F₂",
+      "F₁ = -F₂",
+      "F₁ = 2*F₂",
+      "F₁ * F₂ = 0"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nyutonun üçüncü qanununa görə təsir əks təsirə bərabərdir. Qüvvələr modulca bərabər, istiqamətcə əksdir: $F_1 = -F_2$."
+  },
+  {
+    "id": "q_e1",
+    "topicId": "elektrik",
+    "text": "Dövrə hissəsi üçün Om qanununun düsturu hansıdır?",
+    "options": [
+      "I = U / R",
+      "I = U * R",
+      "I = q / t",
+      "I = P / U"
+    ],
+    "correctIndex": 0,
+    "explanation": "Om qanununa görə cərəyan şiddəti gərginliklə düz, müqavimətlə tərs mütənasibdir: $I = U / R$."
+  },
+  {
+    "id": "q_e2",
+    "topicId": "elektrik",
+    "text": "Müqaviməti $6\\ \\Omega$ və $12\\ \\Omega$ olan iki naqil ardıcıl qoşulduqda dövrənin ümumi müqaviməti nə qədər olar?",
+    "options": [
+      "4 \\Omega",
+      "8 \\Omega",
+      "18 \\Omega",
+      "72 \\Omega"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ardıcıl birləşmədə müqavimətlər toplanır: $R = R_1 + R_2 = 6 + 12 = 18 \\ \\Omega$."
+  },
+  {
+    "id": "q_e3",
+    "topicId": "elektrik",
+    "text": "Müqaviməti $6\\ \\Omega$ və $12\\ \\Omega$ olan iki naqil paralel qoşulduqda dövrənin ümumi müqaviməti nə qədər olar?",
+    "options": [
+      "4 \\Omega",
+      "8 \\Omega",
+      "18 \\Omega",
+      "72 \\Omega"
+    ],
+    "correctIndex": 0,
+    "explanation": "Paralel birləşmədə ümumi müqavimət: $R = (R_1 \\times R_2) / (R_1 + R_2) = (6 \\times 12) / (6 + 12) = 72 / 18 = 4 \\ \\Omega$."
+  },
+  {
+    "id": "q_e4",
+    "topicId": "elektrik",
+    "text": "Elektrik gərginliyinin beynəlxalq sistemdə (BS) vahidi hansıdır?",
+    "options": [
+      "Amper (A)",
+      "Volt (V)",
+      "Om (\\Omega)",
+      "Coul (J)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gərginliyin vahidi Volt-dur (V). O, voltmetrlə ölçülür. Amper cərəyan şiddətinin, Om müqavimətin, Coul isə işin/enerjinin vahididir."
+  },
+  {
+    "id": "q_e5",
+    "topicId": "elektrik",
+    "text": "Elektrik cərəyanı şiddəti hansı cihazla ölçülür?",
+    "options": [
+      "Voltmetr",
+      "Ampermetr",
+      "Ommetr",
+      "Dinamometr"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cərəyan şiddəti ($I$) ampermetrlə ölçülür və dövrəyə ardıcıl qoşulur."
+  },
+  {
+    "id": "q_1779730420119",
+    "topicId": "ilkin-anlaylar",
+    "text": "1. Mexaniki hərəkət nədir?",
+    "options": [
+      "A)  Cismin rənginin dəyişməsi",
+      "B) Cismin kütləsinin artması",
+      "C) Cismin başqa cisimlərə nəzərən yerinin dəyişməsi",
+      "D) Cismin parçalanması"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cismin zaman keçdikcə başqa cisimlərə nəzərən yerinin dəyişməsinə mexaniki hərəkət deyilir."
+  },
+  {
+    "id": "q_1779736232037",
+    "topicId": "ilkin-anlaylar",
+    "text": "2. Maddi nöqtə nədir?",
+    "options": [
+      "A)  Ölçüsü böyük olan cism",
+      "B) Kütləsi olmayan cisim",
+      "C) Hərəkətsiz cisim",
+      "D) Ölçüsü nəzərə alınmayan cisim"
+    ],
+    "correctIndex": 3,
+    "explanation": "Əgər cismin ölçüləri verilən məsələdə nəzərə alınmayacaq qədər kiçikdirsə, həmin cismə maddi nöqtə deyilir."
+  },
+  {
+    "id": "q_1779736457733",
+    "topicId": "ilkin-anlaylar",
+    "text": "3. Hərəkət edən cismin keçdiyi xətt necə adlanır?",
+    "options": [
+      "A) Yol",
+      "B) Trayektoriya",
+      "C) Sürət",
+      "D) Zaman"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779736569153",
+    "topicId": "ilkin-anlaylar",
+    "text": "4. Yol necə kəmiyyətdir?",
+    "options": [
+      "A) Vektorial",
+      "B) Skalyar",
+      "C) Nisbi",
+      "D) Qeyri-sabit"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779736688493",
+    "topicId": "ilkin-anlaylar",
+    "text": "5. Maşın 10 m irəli, 4 m geri gedir. Yol nə qədərdir?",
+    "options": [
+      "A) 6 m",
+      "B) 10 m",
+      "C) 14 m",
+      "D) 4 m"
+    ],
+    "correctIndex": 2,
+    "explanation": "10+4=14m yol gedib"
+  },
+  {
+    "id": "q_1779738155933",
+    "topicId": "ilkin-anlaylar",
+    "text": "6.Maşın dairə vurub başlanğıc nöqtəyə qayıdır. Yerdəyişmə neçədir?",
+    "options": [
+      "A) 0",
+      "B) Yol qədər",
+      "C) Mənfi",
+      "D) Sonsuz"
+    ],
+    "correctIndex": 0,
+    "explanation": "Başlanğıc və son nöqtə eynidir."
+  },
+  {
+    "id": "q_1779738323104",
+    "topicId": "ilkin-anlaylar",
+    "text": "7.Hansı düzxətli hərəkətə aiddir?",
+    "options": [
+      "A) Dönən maşın",
+      "B) Dairə üzrə hərəkət",
+      "C) Liftin hərəkəti",
+      "D) Planetin hərəkəti"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779738556452",
+    "topicId": "ilkin-anlaylar",
+    "text": "8.Hansı dəyişənsürətli hərəkətə nümunədir?",
+    "options": [
+      "A) Sabit sürətlə gedən qatar",
+      "B) Əyləc verən maşın",
+      "C) Dayanan top",
+      "D) Lift"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tormozlanma zamanı cismin sürəti dəyişir və bu zaman təcil yaranır."
+  },
+  {
+    "id": "q_1779738661405",
+    "topicId": "ilkin-anlaylar",
+    "text": "9.Ventilyatorun hərəkəti hansı növə aiddir?",
+    "options": [
+      "A) İrəliləmə",
+      "B) Rəqsi",
+      "C) Fırlanma",
+      "D) Düzxətli"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779738781223",
+    "topicId": "ilkin-anlaylar",
+    "text": "10.Yol ilə yerdəyişmə arasındakı əsas fərq nədir?",
+    "options": [
+      "A) Hər ikisi eynidir",
+      "B) Yol vektorialdır, yerdəyişmə skalyardır",
+      "C) Yol skalyardır, yerdəyişmə vektorialdır",
+      "D) Heç biri deyil"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779741012517",
+    "topicId": "fiziki-kmiyytlr",
+    "text": "1. Hansı kəmiyyət skalyardır?",
+    "options": [
+      "A) Qüvvə",
+      "B) Yerdəyişmə",
+      "C) Kütlə",
+      "D) Sürət"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kütlə yalnız ədədi qiymətə malikdir, istiqaməti yoxdur."
+  },
+  {
+    "id": "q_1779741082402",
+    "topicId": "fiziki-kmiyytlr",
+    "text": "2. Hansı kəmiyyət vektorialdır?",
+    "options": [
+      "A) Zaman",
+      "B) Temperatur",
+      "C) Yol",
+      "D) Qüvvə"
+    ],
+    "correctIndex": 3,
+    "explanation": "Qüvvənin həm qiyməti, həm də istiqaməti var."
+  },
+  {
+    "id": "q_1779741134943",
+    "topicId": "fiziki-kmiyytlr",
+    "text": "3. Skalyar kəmiyyətin əsas xüsusiyyəti nədir?",
+    "options": [
+      "A) İstiqaməti var",
+      "B) Yalnız qiyməti var",
+      "C) Oxla göstərilir",
+      "D) Hərəkət edir"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779741198717",
+    "topicId": "fiziki-kmiyytlr",
+    "text": "4. Vektorial kəmiyyət nəyi göstərir?",
+    "options": [
+      "A) Yalnız ədədi qiyməti",
+      "B) Qiymət və istiqaməti",
+      "C) Yalnız istiqaməti",
+      "D) Heç nəyi"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779741439095",
+    "topicId": "fiziki-kmiyytlr",
+    "text": "5. Hansı cütlük skalyar kəmiyyətlərdir?",
+    "options": [
+      "A) Qüvvə, yerdəyişmə",
+      "B) Kütlə, zaman",
+      "C) Sürət, qüvvə",
+      "D) Təcil, yol"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779741512240",
+    "topicId": "fiziki-kmiyytlr",
+    "text": "6. Hansı cütlük vektorial kəmiyyətlərdir?",
+    "options": [
+      "A) Yol, kütlə",
+      "B) Temperatur, zaman",
+      "C) Qüvvə, yerdəyişmə",
+      "D) Enerji, kütlə"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779741601207",
+    "topicId": "fiziki-kmiyytlr",
+    "text": "7.Aşağıdakılardan hansı istiqamət tələb edir?",
+    "options": [
+      "A) Kütlə",
+      "B) Temperatur",
+      "C) Qüvvə",
+      "D) Enerji"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779741776177",
+    "topicId": "fiziki-kmiyytlr",
+    "text": "8.Hansı kəmiyyət səhv təsnif edilib?",
+    "options": [
+      "A) Zaman – skalyar",
+      "B) Enerji – skalyar",
+      "C) Yerdəyişmə – skalyar",
+      "D) Qüvvə – vektorial"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779741918904",
+    "topicId": "fiziki-kmiyytlr",
+    "text": "9.Aşağıdakılardan hansı həm qiymət, həm istiqamətə malikdir?",
+    "options": [
+      "A) Yol",
+      "B) Kinetik enerji",
+      "C) Ağırlıq qüvəssi",
+      "D) Zaman"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779742003209",
+    "topicId": "fiziki-kmiyytlr",
+    "text": "10.Skalyar kəmiyyətə aid olmayanı seçin:",
+    "options": [
+      "A) Zaman",
+      "B) Yol",
+      "C) Kütlə",
+      "D) Qüvvə"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779742244316",
+    "topicId": "kinematika",
+    "text": "3.Cisim 60 m yolu 12 saniyəyə gedir. Sürət neçədir?",
+    "options": [
+      "A) 2 m/s",
+      "B) 3 m/s",
+      "C) 6 m/s",
+      "D) 5 m/s"
+    ],
+    "correctIndex": 3,
+    "explanation": "v=12/60​=5m/s"
+  },
+  {
+    "id": "q_1779742380446",
+    "topicId": "kinematika",
+    "text": "4. Cisim dairə üzrə bir dövr edir. Yerdəyişmə neçədir?",
+    "options": [
+      "A) 2πR",
+      "B) πR",
+      "C) 0",
+      "D) R"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cisim tam dövr edib başlanğıc nöqtəyə qayıdır.\n\nBaşlanğıc = son nöqtə"
+  },
+  {
+    "id": "q_1779742889828",
+    "topicId": "kinematika",
+    "text": "5.Bərabərsürətli hərəkətdə v–t qrafiki necə olur?",
+    "options": [
+      "A) Düz üfüqi xətt",
+      "B) Artan xətt",
+      "C) Azalan xətt",
+      "D) Əyri xətt"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779743014051",
+    "topicId": "kinematika",
+    "text": "6.Cisim 5 m/s sürətlə 20 saniyə hərəkət edir. Yol neçədir?",
+    "options": [
+      "A) 100 m",
+      "B) 80 m",
+      "C) 25 m",
+      "D) 5 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "𝑆=𝑣⋅𝑡=5⋅20=100 𝑚"
+  },
+  {
+    "id": "q_1779743101237",
+    "topicId": "kinematika",
+    "text": "7.Yol 40 m, yerdəyişmə 10 m-dir. Bu nəyi göstərir?",
+    "options": [
+      "A) Düz xətt hərəkəti",
+      "B) Əyri trayektoriya",
+      "C) Dayanma",
+      "D) Sürət artımı"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779743325434",
+    "topicId": "kinematika",
+    "text": "8.S–t qrafikində xətt nəyi göstərir?",
+    "options": [
+      "A) Təcil",
+      "B) Sürət",
+      "C) Zaman",
+      "D) Kütlə"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "q_1779743486312",
+    "topicId": "kinematika",
+    "text": "9.Cisim 5 m/s sürətlə hərəkət edir. S–t qrafikində 10 s-də neçə m gedər?",
+    "options": [
+      "A) 10 m",
+      "B) 20 m",
+      "C) 30 m",
+      "D) 50 m"
+    ],
+    "correctIndex": 3,
+    "explanation": "S=5⋅10=50m"
+  },
+  {
+    "id": "q_1779743578810",
+    "topicId": "kinematika",
+    "text": "10.Bərabərsürətli hərəkətdə hansı səhvdir?",
+    "options": [
+      "A) Sürət sabitdir",
+      "B) Təcil = 0",
+      "C) Hər saniyə eyni yol gedilir",
+      "D) Sürət dəyişir"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  }
+]

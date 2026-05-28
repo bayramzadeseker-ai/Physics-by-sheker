@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1779568726623",
+    "role": "admin",
+    "createdAt": "2026-05-23T20:38:46.623Z",
+    "username": "sekerbayramzade",
+    "email": "bayramzadeseker@gmail.com",
+    "password": "$2a$10$NDPFKlVMr7nmPwY10UxUtOHaRb6T/oeFNuwJjoSmgEKlaOcIvZWTK"
+  },
+  {
+    "id": "1779645798864",
+    "role": "student",
+    "createdAt": "2026-05-24T18:03:18.864Z",
+    "username": "qasimov.rufet",
+    "email": "rufet.qasimovhugo@gmail.com",
+    "password": "$2a$10$fSByKjYcSnnjOvdwN6bzqO4cesfQCyPjKe/9l35S5GXvUph3Limtm"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ilkin-anlaylar",
+    "title": "İlkin anlayışlar",
+    "description": "Mexaniki hərəkət . Maddi nöqtə . Trayektoriya . Yol və yerdəyişmə",
+    "content": "Mexaniki hərəkət\n\nCismin zaman keçdikcə başqa cisimlərə nəzərən yerinin dəyişməsinə mexaniki hərəkət deyilir.\n\nMəsələn:\n\nmaşının yolda getməsi\ntopun yuvarlanması\nplanetlərin hərəkəti\n\nMexaniki hərəkətdə əsas məsələ cismin mövqeyinin dəyişməsidir.\nMexaniki hərəkətin növləri\n\nMexaniki hərəkət əsasən trayektoriyasına və hərəkətin xarakterinə görə növlərə bölünür.\n\n1. Trayektoriyasına görə hərəkət növləri\nDüzxətli hərəkət\n\nCisim düz xətt boyunca hərəkət edirsə, buna düzxətli hərəkət deyilir.\n\nMəsələn:\n\ndüz yolda gedən maşın\nliftin hərəkəti\nƏyrixətli hərəkət\n\nCisim əyri xətt üzrə hərəkət edirsə, buna əyrixətli hərəkət deyilir.\n\nMəsələn:\n\ndönən maşın\nhavaya atılan top\nplanetlərin hərəkəti\n\n2. Sürətinə görə hərəkət növləri\n\n  a. irəliləmə hərəkəti\n\nCismin bütün nöqtələri eyni zamanda eyni istiqamətdə və eyni qədər yer dəyişirsə, buna irəliləmə hərəkəti deyilir.\n\nYəni cisim dönmür, sadəcə yerini dəyişir.\n\nXüsusiyyəti\nCismin bütün nöqtələrinin sürəti eyni olur.\nCisim öz formasını və istiqamətini dəyişmir.\nFırlanma baş vermir.\nMisallar\n-Düz yolda gedən avtomobil\n-Liftin yuxarı-aşağı hərəkəti\n-Qatarın rels boyunca hərəkəti\n\n\n  b. fırlanma hərəkəti\nCisim bir ox ətrafında fırlanırsa:\nFırlanma hərəkəti deyilir.\n\nMəsələn:\n\n-ventilyator\n-Yer kürəsinin öz oxu ətrafında fırlanması\n\n\n  c. rəqsi hərəkət\n\nCisim eyni hərəkəti təkrar edirsə:\n\nRəqsi hərəkət adlanır.\n\nMəsələn:\n\n-saatın mayatniki\n-yelləncək\n-gitara simi\n\n\n\nMaddi nöqtə\n\nƏgər cismin ölçüləri verilən məsələdə nəzərə alınmayacaq qədər kiçikdirsə, həmin cismə maddi nöqtə deyilir.\n\nMəsələn:\n\nBakıdan Gəncəyə gedən maşını məsafə hesablayarkən maddi nöqtə kimi götürə bilərik.\nAmma maşını qaraja salarkən ölçüsü vacib olur, artıq maddi nöqtə sayılmır.\n\nYəni:\n\nÖlçü əhəmiyyətsizdirsə → maddi nöqtə.\n\n\nTrayektoriya\n\nHərəkət edən cismin keçdiyi xəttə trayektoriya deyilir.\n\nTrayektoriya:\n\n-düz xətt\n-əyri xətt\n-dairəvi xətt ola bilər.\n\nMəsələn:\n\nmaşının düz yolda izi → düzxətli trayektoriya\nfutbol topunun havadakı yolu → əyri trayektoriya\n\nYol\n\nCismin trayektoriya boyunca qət etdiyi məsafəyə yol deyilir.\n\nYol:\n\n-skalyar kəmiyyətdir\n-yalnız qiyməti olur\n-S və l hərfi ilə işarə edilir\n-əsas vahidi metrdir (m)\n-ölçü cihazı ölçü lenti və xətkeşdir\n\nMəsələn:\nBir maşın:\n\n3 m irəli\n2 m geri getsə\n\ngetdiyi ümumi yol:\n\n3 + 2 = 5 m\n\n\nYerdəyişmə\n\nCismin başlanğıc mövqeyi ilə son mövqeyini birləşdirən istiqamətli parçaya yerdəyişmə deyilir.\n\n-vektorial kəmiyyətdir\n-həm qiyməti, həm istiqaməti var\n-yalnız s hərfi ilə işarə olunur\n-əsas vahidi metrdir (m)\n-ölçü cihazı ölçü lenti və xətkeşdir\n\nYuxarıdakı nümunədə:\n\nmaşın 3 m irəli,\nsonra 2 m geri gedib.\n\nSon vəziyyət başlanğıcdan 1 m irəlidədir.\n\nDeməli yerdəyişmə:\n\n1 m\n\n\n\nYadda saxla : yol həmişə yerdəyişmədən böyükdür yalnız düzxətli bərarbərsürətli hərəkətdə bir- birinə bərabərdir",
+    "examples": []
+  },
+  {
+    "id": "fiziki-kmiyytlr",
+    "title": "Fiziki kəmiyyətlər",
+    "description": "Vektorial və skalyar kəmiyyətlər",
+    "content": "Vektorial və skalyar kəmiyyətlər\n\nFizikada kəmiyyətlər iki əsas qrupa bölünür:\n\nskalyar kəmiyyətlər və vektorial kəmiyyətlər\n\n1. Skalyar kəmiyyətlər\n\nSkalyar kəmiyyətlər yalnız qiymətə (ədədi ölçüyə) malik olur, istiqaməti olmur.\n\nXüsusiyyətləri:\nyalnız ədəd ilə ifadə olunur\nistiqamət yoxdur\nsadəcə “neçə?” sualına cavab verir\nNümunələr:\nkütlə (5 kg)\nzaman (10 s)\ntemperatur (25°C)\nyol (100 m)\nenerji (50 J)\n\n2. Vektorial kəmiyyətlər\n\nVektorial kəmiyyətlər həm qiymətə, həm də istiqamətə malik olur.\n\nXüsusiyyətləri:\nhəm ədəd, həm istiqamət var\n“haraya?” sualına da cavab verir\nox və ya oxlu xətt ilə göstərilir\nNümunələr:\nyerdəyişmə\nsürət (vektor sürət)\nqüvvə\ntəcil\n\n3. Sadə izah\nƏgər deyiriksə: “5 metr getdim” → bu skalyardır\nƏgər deyiriksə: “5 metr şimala getdim” → bu vektorialdır\n\n4. Yadda saxla\n\nSkalyar = sadə ədəd\nVektorial = ədəd + istiqamət",
+    "examples": [
+      {
+        "question": "Skalyar kəmiyyət nümunələri (yalnız qiymət var)",
+        "solution": "Kütlə → 5 kg\nZaman → 10 s\nTemperatur → 25°C\nYol → 100 m\nEnerji → 50 J\nGüc (power) → 200 W\n\n👉 Burada istiqamət yoxdur, sadəcə ədəd var."
+      },
+      {
+        "question": "Vektorial kəmiyyət nümunələri (qiymət + istiqamət)",
+        "solution": "Qüvvə → 10 N şərqə\nYerdəyişmə → 5 m şimala\nSürət (vektor sürət) → 20 m/s cənuba\nTəcil → 2 m/s² yuxarı\nAğırlıq qüvvəsi → 50 N aşağı\n\n👉 Burada həm ölçü, həm də istiqamət var."
+      }
+    ]
+  },
+  {
+    "id": "kinematika",
+    "title": "Kinematika",
+    "description": "Kinematikanın əsasları. Düzxətli bərabərsürətli hərəkət",
+    "content": "Düzxətli bərabərsürətli hərəkət\n\n📌 Tərif\n\nCisim düz xətt boyunca hərəkət edərkən bərabər zaman intervallarında eyni yol qət edirsə, buna düzxətli bərabərsürətli hərəkət deyilir.\n\n🔵 Sadə izah\n\nCisim düz yolla gedir və sürəti dəyişmir.\n\nMəsələn:\n\nhər saniyə 5 m gedən maşın\nsabit sürətlə hərəkət edən qatar\n\n📐 Əsas xüsusiyyətlər\nTrayektoriya → düz xətt\nSürət → sabit qalır\nSürət dəyişmir\nEyni vaxtda eyni məsafə qət edilir\n🧮 Əsas formula\n\nv= s:t\n\nBurada:\n\nv → sürət\nS → yol\nt → zaman\n\n📉 Düzxətli bərabərsürətli hərəkətin qrafik izahı\n\nBu mövzuda əsas 2 qrafik var:\n\nYol–zaman (S–t) qrafiki\nSürət–zaman (v–t) qrafiki\n📈 1. Yol–zaman (S–t) qrafiki\n\nDüzxətli bərabərsürətli hərəkətdə:\n\nS=vt\n\n📌 Xüsusiyyətlər:\nQrafik düz xəttdir\nBaşlanğıcdan keçir (əgər S₀ = 0)\nMeyl (diklik) sürəti göstərir\n🧠 Sadə izah:\nvaxt artdıqca yol da bərabər artır\nyəni xətt düz və sabit qalır\n📊 Görünüş (təsəvvür et):\n\nS\n│        /\n│      /\n│    /\n│  /\n│/\n└──────── t\n\n📉 2. Sürət–zaman (v–t) qrafiki\n📌 Xüsusiyyətlər:\nQrafik üfüqi düz xəttdir\nSürət dəyişmir\n\nv=const\n\n🧠 Sadə izah:\nvaxt keçsə də sürət eyni qalır\n📊 Görünüş:\nv\n│──────────────\n│\n│\n└────────────── t",
+    "examples": [
+      {
+        "question": "📊 Misal : Əgər cisim 20 saniyədə 100 metr gedirsə onun sürətini tapın.",
+        "solution": "v = s/t = 100 / 20 = 5 m/s"
+      }
+    ]
+  },
+  {
+    "id": "dzxtli-brabrtcilli-hrkt",
+    "title": "Düzxətli bərabərtəcilli hərəkət",
+    "description": "Ani sürət. Orta sürət. Təcil. Bərabərtəcilli hərəkət",
+    "content": "⚡ 1. Ani sürət\n📌 Tərif\n\nAni sürət — cismin müəyyən bir andakı sürətidir.\n\n🧠 Sadə izah:\n\n“Elə bu anda nə qədər sürətlə gedir?”\n\n📍 Xüsusiyyətlər:\nÇox qısa zaman anına aiddir\nSürət dəyişə bilər\nAdətən spidometr göstərir\n📊 2. Orta sürət\n📌 Tərif\n\nOrta sürət — ümumi yolun ümumi zamana nisbətidir.\n\n📍 Misal:\n\nƏgər:\n\nS = 100 m\nt = 20 s\n\n\n📌 Tərif\n\nTəcil — sürətin zamanla dəyişmə sürətidir.\n\n\n\t​\n\n\t​",
+    "examples": []
+  }
+]

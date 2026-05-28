@@ -1,0 +1,86 @@
+[
+  {
+    "id": "res_1779568840699",
+    "date": "2026-05-23T20:40:40.700Z",
+    "userId": "1779568726623",
+    "type": "exam",
+    "score": 88,
+    "correctCount": 7,
+    "totalCount": 8
+  },
+  {
+    "id": "res_1779645870648",
+    "date": "2026-05-24T18:04:30.648Z",
+    "userId": "1779645798864",
+    "type": "test",
+    "topicId": "kinematika",
+    "topicTitle": "Kinematika",
+    "score": 80,
+    "correctCount": 4,
+    "totalCount": 5
+  },
+  {
+    "id": "res_1779645917003",
+    "date": "2026-05-24T18:05:17.003Z",
+    "userId": "1779645798864",
+    "type": "exam",
+    "score": 13,
+    "correctCount": 1,
+    "totalCount": 8
+  },
+  {
+    "id": "res_1779736050922",
+    "date": "2026-05-25T19:07:30.922Z",
+    "userId": "1779568726623",
+    "type": "test",
+    "topicId": "ilkin-anlaylar",
+    "topicTitle": "İlkin anlayışlar",
+    "score": 0,
+    "correctCount": 0,
+    "totalCount": 1
+  },
+  {
+    "id": "res_1779736274851",
+    "date": "2026-05-25T19:11:14.851Z",
+    "userId": "1779568726623",
+    "type": "test",
+    "topicId": "ilkin-anlaylar",
+    "topicTitle": "İlkin anlayışlar",
+    "score": 100,
+    "correctCount": 2,
+    "totalCount": 2
+  },
+  {
+    "id": "res_1779736756556",
+    "date": "2026-05-25T19:19:16.556Z",
+    "userId": "1779568726623",
+    "type": "test",
+    "topicId": "ilkin-anlaylar",
+    "topicTitle": "İlkin anlayışlar",
+    "score": 100,
+    "correctCount": 5,
+    "totalCount": 5
+  },
+  {
+    "id": "res_1779736914689",
+    "date": "2026-05-25T19:21:54.689Z",
+    "userId": "1779568726623",
+    "type": "test",
+    "topicId": "ilkin-anlaylar",
+    "topicTitle": "İlkin anlayışlar",
+    "score": 20,
+    "correctCount": 1,
+    "totalCount": 5
+  },
+  {
+    "id": "res_1779738881407",
+    "date": "2026-05-25T19:54:41.407Z",
+    "userId": "1779568726623",
+    "type": "test",
+    "topicId": "ilkin-anlaylar",
+    "topicTitle": "İlkin anlayışlar",
+    "score": 100,
+    "correctCount": 10,
+    "totalCount": 10
+  }
+]
